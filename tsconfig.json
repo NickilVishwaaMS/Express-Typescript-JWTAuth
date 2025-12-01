@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    /* File locations */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Language and environment */
+    "target": "ES2020",
+    "module": "commonjs",
+    "lib": ["ES2020"],
+    "types": ["node"],
+
+    /* Node.js compatibility */
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+
+    /* Maps */
+    "sourceMap": true,
+    "declaration": false,
+
+    /* Type safety */
+    "strict": true,
+    
+    /* Other recommended options */
+    "resolveJsonModule": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
